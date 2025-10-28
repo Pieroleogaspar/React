@@ -1,0 +1,22 @@
+{
+    "contatos": [
+        {
+            "id": "1",
+            "nome": "Dom Casmurro",
+            "whatsapp": 256,
+            "email": "Literatura"
+        },
+        {
+            "id": "2",
+            "nome": "Dom Casmurro",
+            "whatsapp": 256,
+            "email": "Literatura"
+        },
+        {
+            "id": "3",
+            "nome": "Dom Casmurro",
+            "whatsapp": 256,
+            "email": "Literatura"
+        }
+    ]
+}
